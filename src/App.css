@@ -1,0 +1,88 @@
+.header{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin-bottom: 20px;
+  align-items: center;
+}
+h1{
+  font-size: 3.5em;
+  color: #333;
+}
+.search-img{
+  width: 20px;
+  height: 20px;
+}
+.search-button{
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+input{
+  background: none;
+  outline: none;
+  border: none;
+  font-size: large;
+  flex: 1;
+}
+.header-input{
+  display: flex;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  width: 450px;
+  background: linear-gradient(100deg, #f9f9f9 0%, #c0d8f8 100%);
+}
+.search-button:hover{
+  transform: scale(1.1);
+}
+.meanings{
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 70%;
+}
+.meanings div{
+  border-bottom: #222 1px solid;
+  padding: 10px 0;
+}
+h2{
+  font-size: 2em;
+  color: #4b5ce0;
+  margin-bottom: 20px;
+}
+.meaning{
+  background: linear-gradient(135deg, #f9f9f9 0%, #e0e0e0 100%);
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-bottom: #222 1px solid;
+}
+.part-of-speech{
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 10px;
+}
+.definition{
+  font-size: 1em;
+  color: #555;
+  margin-left: 20px;
+  margin-bottom: 5px;
+}
+i{
+  font-size: 0.9em;
+  color: #7a9fe3;
+  font-style: italic;
+
+}
+.result{
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-bottom: #222 1px solid;
+  margin-top: 50px;
+}
